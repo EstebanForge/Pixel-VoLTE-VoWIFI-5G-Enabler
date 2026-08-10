@@ -33,10 +33,6 @@ Remember to enable VoLTE, VoWIFI & 5G in your device settings.
 ## License
 This project is licensed under the [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.en.html) license.
 
-## Contact
-
-esteban (at) attitude.cl
-
 ## Disclaimer
 
 This module is provided as is, without any warranty. You are responsible for any damage caused by using this module. Use at your own risk.
